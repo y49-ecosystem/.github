@@ -1,3 +1,7 @@
+<div align="right">
+  <a href="README.md">English</a> | <a href="README.es.md">Español</a>
+</div>
+
 # y49.Lab
 
 ### Infrastructure Engineering. Fast & Secure by Design.
