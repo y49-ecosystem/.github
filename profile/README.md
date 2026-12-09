@@ -6,7 +6,7 @@
 
 ### Infrastructure Engineering. Fast & Secure by Design.
 
-Infrastructure Engineer building expertise in Performance & Security. I craft solid foundations (Linux, Proxmox, Incus) and engineer fast, secure low-level systems (eBPF, Go/C). I share what I learn.
+Infrastructure Engineer building expertise in System Design, Performance & Security. I craft solid foundations (Linux, Proxmox, Incus) and engineer fast, secure low-level systems (eBPF, Go/C). I share what I learn.
 
 - [Explore the Ecosystem](https://y49uil4r.dev)
 - [Discover our Infrastructure](https://github.com/y49-lab/y49-infra)
