@@ -2,7 +2,7 @@
   <a href="README.md">English</a> | <a href="README.es.md">Español</a>
 </div>
 
-# y49.Lab
+# y49 Ecosystem Lab
 
 ### Infrastructure Engineering. Fast & Secure by Design.
 
